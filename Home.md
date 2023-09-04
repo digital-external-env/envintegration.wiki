@@ -13,3 +13,27 @@ During the development of this library, integrations with open APIs of various s
 - The third module manages the external physical environment of a person through the Yandex Smart Home API based on data from the first two modules. This module is able to influence the external physical environment in order to improve the psycho-emotional state of a person. This may include adjusting the lighting, atmosphere, background sound and other parameters that can have a positive effect on the emotional state.
 - The fourth module interacts with the data obtained from the first two modules and provides recommendations for maintaining psycho-emotional balance through filtering text messages and recommendations for managing external devices.
 This approach allows a personalized approach to improving the psychological state of each user based on their individual needs.
+
+# Getting started
+
+## Prerequisites
+
+[**env_manage**] Before you start, you need to register your application with
+the [yandex authentication system](https://oauth.yandex.ru)
+After that, using the received token, following
+the [instruction](https://yandex.ru/dev/id/doc/dg/oauth/concepts/about.html), you need to get the client_token to work
+with the API
+
+[**pes_env**] Before you start, you also need to register your application with
+the [google o2 authentication system](https://developers.google.com/identity/protocols/oauth2?hl=en). After that, using
+the received token for `GoogleFitApi` using
+
+## Installation
+
+  ```sh
+  pip install git+ssh://github.com/digital-external-env/envintegration.git
+  ````
+  or 
+  ```sh
+  pdm add git+ssh://github.com/digital-external-env/envintegration.git
+  ```
