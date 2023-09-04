@@ -3,7 +3,7 @@ devices. Modules methods allow you to separately manage smart home devices using
 The `YandexSession`/`YandexSessionAsync` class is used to control smart speakers. The library provides convenient direct
 access to device objects that allow you to access device-accessible methods
 
-#### Smart devices
+## Smart devices
 
 You must create an instance of the Yandex API class by specifying in the client_token attribute a token received by
 instructions
@@ -13,7 +13,7 @@ from envintegration import YandexApi
 
 api = YandexApi(client_token=client_token)
 ```
-###### Getting Smart Home Information
+#### Getting Smart Home Information
 
 ```python
 api.get_smart_home_info()
@@ -24,7 +24,7 @@ to methods available for devices, obtaining properties, abilities and informatio
 
 (Note that all methods except set_id are asynchronous)
 
-###### Getting device information and device management
+#### Getting device information and device management
 
 ```python
 my_purifer = api.purifer.set_id(device_id='')
@@ -37,7 +37,7 @@ my_vacuum_cleaner.mode(value='turbo')
 
 ```
 
-#### Yandex smart speakers
+## Yandex smart speakers
 
 You must create an instance of the YandexSession or YandexSessionAsync class by specifying the column id, obtained using
 the above methods, as well as the login and password from the Yandex account.
@@ -98,7 +98,7 @@ To delete a script, use the method:
 my_station.delete_scenario(scenario_id='')
 ```
 
-### Alternative smart speaker manage
+## Alternative smart speaker manage
 
 
 If the use of YandexSession fails on the server side, you can use the SeleniumQuasar class:
